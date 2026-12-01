@@ -5,7 +5,7 @@ const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 // Resolve the model once. `.trim()` strips trailing newlines/spaces that can
 // sneak into the CLAUDE_MODEL env var when pasted in the Vercel dashboard —
 // a stray "\n" produces a 404 not_found_error from the Anthropic API.
-const CLAUDE_MODEL = (process.env.CLAUDE_MODEL?.trim() || "claude-sonnet-4-5");
+const CLAUDE_MODEL = (process.env.CLAUDE_MODEL?.trim() || "claude-sonnet-5-5");
 
 // ── A6: Prompt-injection guard ──────────────────────────────────────────────
 // All AI endpoints pass user-supplied strings (company name, niche, etc.)
